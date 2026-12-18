@@ -15,3 +15,6 @@ Gunakan Python 3.10+ dengan Jupyter. Ekstrak ZIP, letakkan notebook dan CSV dala
 
 ## Catatan hasil
 Metrik acuan pada split uji 80:20 dan threshold 0.50: accuracy 0.8103, precision 0.5915, recall 0.4604, F1 0.5178, ROC-AUC 0.7717, PR-AUC 0.5502. Model adalah baseline akademik pada dataset historis, bukan dasar keputusan kredit otomatis.
+
+##Google colab
+https://colab.research.google.com/drive/16uISKFH75IbCvWwRKGlca59lAashR-_D?usp=sharing
