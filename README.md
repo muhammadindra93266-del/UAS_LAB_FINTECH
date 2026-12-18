@@ -6,7 +6,7 @@ Dashboard analisis risiko gagal bayar kartu kredit menggunakan Random Forest dan
 Unduh [CreditGuard_Paket_Pengumpulan_Final.zip](./CreditGuard_Paket_Pengumpulan_Final.zip) untuk notebook, dataset, laporan Word dan Markdown, hasil evaluasi, grafik, dan requirements.
 
 ## Demo
-Demo Gradio aktif saat diperiksa pada 17 Desember 2026: https://fa1f7c8e2c54883ee7.gradio.live
+Demo Gradio aktif saat diperiksa pada 17 Desember 2026:  https://3517477de021760dc0.gradio.live
 
 Link share bersifat sementara dan dapat berhenti ketika runtime notebook ditutup.
 
